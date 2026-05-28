@@ -1,0 +1,6 @@
+{
+  "name": "SmartLink Solutions Database",
+  "description": "An offline-first database, inventory manager, POS invoice register, and quotation sheet generator for SmartLink Solutions (TK Printerz), Hauna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
